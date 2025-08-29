@@ -1,0 +1,24 @@
+# Makefile for Python project
+
+# Default target
+.PHONY: help
+help:
+	@echo "Usage:"
+	@echo "  make run     - Run the main Python script"
+	@echo "  make test    - Run tests using pytest"
+	@echo "  make clean   - Clean up temporary files"
+
+# Run the main Python script
+.PHONY: run
+run:
+	python main.py
+
+# Run tests using pytest
+.PHONY: test
+test:
+	python -m pytest tests/
+
+# Clean up temporary files
+.PHONY: clean
+clean:
+	rm -rf __pycache__ .pytest_cache .coverage htmlcov/
