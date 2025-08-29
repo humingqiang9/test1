@@ -1,0 +1,3 @@
+Largest file in '.' directory:
+Filename: LICENSE
+Size: 11357 bytes
