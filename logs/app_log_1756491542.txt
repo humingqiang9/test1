@@ -1,0 +1,13 @@
+[2025-08-30 10:00:00] INFO: Application started successfully.
+[2025-08-30 10:05:23] DEBUG: User 'john_doe' logged in.
+[2025-08-30 10:15:42] WARNING: Failed login attempt for user 'jane_smith' from IP 192.168.1.100.
+[2025-08-30 10:30:11] INFO: User 'john_doe' accessed module 'reports'.
+[2025-08-30 11:02:55] ERROR: Database connection timeout. Retrying...
+[2025-08-30 11:03:01] INFO: Database reconnected successfully.
+[2025-08-30 11:45:10] DEBUG: User 'john_doe' generated report 'sales_q3'.
+[2025-08-30 12:00:05] INFO: Scheduled backup initiated.
+[2025-08-30 12:05:32] WARNING: Low disk space on '/var/log'. 1.2GB remaining.
+[2025-08-30 12:10:48] INFO: User 'admin' changed security settings.
+[2025-08-30 12:15:20] DEBUG: User 'jane_smith' logged in.
+[2025-08-30 12:30:01] INFO: Application shutdown initiated.
+[2025-08-30 12:30:05] INFO: Application stopped.
