@@ -1,0 +1,32 @@
+# Email Validation Regex Pattern
+
+## Pattern
+^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$
+
+## Explanation
+- ^ : Start of string anchor
+- [a-zA-Z0-9._%+-]+ : Matches one or more characters that can be:
+  - Letters (a-z, A-Z)
+  - Numbers (0-9)
+  - Special characters: period (.), underscore (_), percent (%), plus (+), or hyphen (-)
+  - This represents the local part (before the @)
+- @ : Matches the literal @ symbol
+- [a-zA-Z0-9.-]+ : Matches one or more characters that can be:
+  - Letters (a-z, A-Z)
+  - Numbers (0-9)
+  - Special characters: period (.) or hyphen (-)
+  - This represents the domain name part
+- \. : Matches the literal period (.) before the TLD
+- [a-zA-Z]{2,} : Matches two or more letters, representing the Top Level Domain (TLD)
+- $ : End of string anchor
+
+## Example Valid Emails
+- user@example.com
+- test.email+tag@domain.co.uk
+- user123@sub.domain.org
+
+## Example Invalid Emails
+- plainaddress (missing @ and domain)
+- @missingdomain.com (missing local part)
+- missing@.com (missing domain name)
+- missing@domain. (missing TLD)
