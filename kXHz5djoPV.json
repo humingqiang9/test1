@@ -1,0 +1,34 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Comprar mantimentos",
+      "completed": false,
+      "priority": "high"
+    },
+    {
+      "id": 2,
+      "title": "Agendar consulta médica",
+      "completed": false,
+      "priority": "medium"
+    },
+    {
+      "id": 3,
+      "title": "Enviar relatório para o chefe",
+      "completed": true,
+      "priority": "high"
+    },
+    {
+      "id": 4,
+      "title": "Ler capítulo do livro",
+      "completed": false,
+      "priority": "low"
+    },
+    {
+      "id": 5,
+      "title": "Pagar contas",
+      "completed": false,
+      "priority": "high"
+    }
+  ]
+}
