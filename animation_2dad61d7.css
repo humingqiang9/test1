@@ -1,0 +1,17 @@
+/* CSS Keyframe Animation for Moving Box */
+.box {
+  width: 100px;
+  height: 100px;
+  background-color: #3498db;
+  position: relative;
+  animation: moveHorizontal 3s infinite alternate ease-in-out;
+}
+
+@keyframes moveHorizontal {
+  0% {
+    left: 0px;
+  }
+  100% {
+    left: 200px;
+  }
+}
