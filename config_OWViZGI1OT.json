@@ -1,0 +1,36 @@
+{
+  "server": {
+    "host": "192.168.1.100",
+    "port": 8080,
+    "ssl": true,
+    "ssl_certificate": "/path/to/certificate.crt",
+    "ssl_key": "/path/to/private.key"
+  },
+  "database": {
+    "host": "localhost",
+    "port": 5432,
+    "name": "myapp_db",
+    "username": "db_user",
+    "password": "secure_password"
+  },
+  "logging": {
+    "level": "INFO",
+    "file": "/var/log/myapp.log",
+    "max_file_size": "100MB",
+    "backup_count": 5
+  },
+  "cache": {
+    "backend": "redis",
+    "host": "localhost",
+    "port": 6379,
+    "ttl": 3600
+  },
+  "api": {
+    "rate_limit": 1000,
+    "rate_limit_window": 3600,
+    "cors_origins": [
+      "https://example.com",
+      "https://app.example.com"
+    ]
+  }
+}
