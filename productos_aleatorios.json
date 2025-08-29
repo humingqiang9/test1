@@ -1,0 +1,29 @@
+{
+  "products": [
+    {
+      "nombre": "Laptop Gamer",
+      "precio": 1200.99,
+      "categoria": "Electrónica"
+    },
+    {
+      "nombre": "Libro de Python",
+      "precio": 29.99,
+      "categoria": "Libros"
+    },
+    {
+      "nombre": "Camiseta Algodón",
+      "precio": 19.50,
+      "categoria": "Ropa"
+    },
+    {
+      "nombre": "Auriculares Bluetooth",
+      "precio": 89.99,
+      "categoria": "Electrónica"
+    },
+    {
+      "nombre": "Juego de Mesa",
+      "precio": 35.75,
+      "categoria": "Juguetes"
+    }
+  ]
+}
