@@ -1,0 +1,16 @@
+# Database Configuration
+database:
+  host: localhost
+  port: 5432
+  name: myapp_db
+  user: db_user
+  password: db_password
+  dialect: postgresql
+  pool_size: 10
+  max_overflow: 20
+  
+# Connection settings
+connection:
+  timeout: 30
+  retry_attempts: 3
+  ssl_enabled: false
