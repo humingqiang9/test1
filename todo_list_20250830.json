@@ -1,0 +1,39 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Buy groceries",
+      "description": "Milk, bread, eggs, fruits",
+      "completed": false,
+      "priority": "high"
+    },
+    {
+      "id": 2,
+      "title": "Finish project report",
+      "description": "Complete the quarterly project report for client presentation",
+      "completed": false,
+      "priority": "medium"
+    },
+    {
+      "id": 3,
+      "title": "Schedule dentist appointment",
+      "description": "Call dentist office to schedule checkup",
+      "completed": true,
+      "priority": "low"
+    },
+    {
+      "id": 4,
+      "title": "Prepare presentation slides",
+      "description": "Create slides for tomorrow's team meeting",
+      "completed": false,
+      "priority": "high"
+    },
+    {
+      "id": 5,
+      "title": "Read new book",
+      "description": "Start reading the new fiction book",
+      "completed": false,
+      "priority": "low"
+    }
+  ]
+}
