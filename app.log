@@ -1,0 +1,11 @@
+ * Serving Flask app 'app'
+ * Debug mode: on
+Address already in use
+Port 5000 is in use by another program. Either identify and stop that program, or start the server with a different port.
+s (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://21.0.9.154:5000
+Press CTRL+C to quit
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 846-815-213
