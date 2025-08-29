@@ -1,0 +1,3 @@
+Hola, este es un archivo de prueba.
+El script de Node.js leerá este contenido.
+Fin del archivo.
