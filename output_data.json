@@ -1,0 +1,32 @@
+[
+    {
+        "name": "John Doe",
+        "age": "35",
+        "city": "New York",
+        "country": "USA"
+    },
+    {
+        "name": "Jane Smith",
+        "age": "28",
+        "city": "London",
+        "country": "UK"
+    },
+    {
+        "name": "Carlos Rodriguez",
+        "age": "42",
+        "city": "Mexico City",
+        "country": "Mexico"
+    },
+    {
+        "name": "Yuki Tanaka",
+        "age": "31",
+        "city": "Tokyo",
+        "country": "Japan"
+    },
+    {
+        "name": "Maria Silva",
+        "age": "29",
+        "city": "São Paulo",
+        "country": "Brazil"
+    }
+]
