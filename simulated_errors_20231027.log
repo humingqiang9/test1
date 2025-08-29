@@ -1,0 +1,8 @@
+[2023-10-27 10:15:23] ERROR: Failed to connect to database 'user_db'. Retrying in 5 seconds...
+[2023-10-27 10:15:28] ERROR: Database connection retry failed. Check network settings.
+[2023-10-27 10:22:41] WARNING: High memory usage detected (85%).
+[2023-10-27 10:30:01] ERROR: Unable to load configuration file '/etc/myapp/config.ini'. Using defaults.
+[2023-10-27 10:45:12] CRITICAL: Application crash detected in module 'data_processor.py'. Stack trace written to 'crash_report.log'.
+[2023-10-27 11:01:55] ERROR: Timeout while waiting for response from external API 'https://api.example.com/data'.
+[2023-10-27 11:10:09] WARNING: Disk space low (1.2 GB remaining).
+[2023-10-27 11:30:33] ERROR: Invalid user input received. Field 'email' failed validation.
