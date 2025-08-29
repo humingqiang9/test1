@@ -1,0 +1,10 @@
+[2025-08-29 10:00:01] ERROR: Falha na conexão com o banco de dados. Verifique as credenciais.
+[2025-08-29 10:05:23] WARNING: Tempo de resposta lento detectado no serviço de API.
+[2025-08-29 10:15:42] ERROR: Arquivo de configuração não encontrado: /etc/myapp/config.ini
+[2025-08-29 10:22:17] CRITICAL: Memória insuficiente para executar o processo de renderização.
+[2025-08-29 10:30:05] ERROR: Permissão negada ao tentar acessar o diretório /var/log/appdata.
+[2025-08-29 10:45:31] WARNING: Tentativa de login inválida para o usuário admin.
+[2025-08-29 11:00:12] ERROR: Timeout ao chamar o serviço externo de pagamento.
+[2025-08-29 11:15:59] INFO: Aplicação reiniciada com sucesso após falha crítica.
+[2025-08-29 11:30:44] ERROR: Erro de sintaxe no script de inicialização startup.sh.
+[2025-08-29 11:45:28] WARNING: Espaço em disco abaixo de 10% na partição raiz.
