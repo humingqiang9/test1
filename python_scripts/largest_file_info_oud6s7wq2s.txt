@@ -1,0 +1,4 @@
+Largest file information:
+File path: ./largest_file_finder.py
+File size: 2920 bytes
+File size: 0.00 MB
