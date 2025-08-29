@@ -1,0 +1,8 @@
+2023-10-27 08:15:22 INFO  [MainThread] Application started successfully.
+2023-10-27 08:16:01 WARNING [Thread-1] Failed to connect to database 'db-prod-1'. Retrying...
+2023-10-27 08:16:05 INFO  [Thread-1] Connected to database 'db-prod-1' on retry.
+2023-10-27 08:17:10 DEBUG [MainThread] Processing user request for ID u-12345.
+2023-10-27 08:17:15 ERROR [Thread-3] NullPointerException in user data parser for ID u-12345.
+2023-10-27 08:18:00 INFO  [MainThread] User request processed with default data.
+2023-10-27 08:22:45 INFO  [Thread-2] Scheduled backup job started.
+2023-10-27 08:25:33 INFO  [Thread-2] Backup completed successfully. Files: 1200.
