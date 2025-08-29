@@ -1,0 +1,34 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Comprar mantimentos",
+      "description": "Comprar leite, pão, ovos e frutas",
+      "completed": false
+    },
+    {
+      "id": 2,
+      "title": "Reunião com o time",
+      "description": "Reunião semanal para discutir o progresso do projeto",
+      "completed": true
+    },
+    {
+      "id": 3,
+      "title": "Preparar apresentação",
+      "description": "Criar slides para a apresentação do cliente",
+      "completed": false
+    },
+    {
+      "id": 4,
+      "title": "Ler livro",
+      "description": "Ler pelo menos 30 minutos por dia",
+      "completed": false
+    },
+    {
+      "id": 5,
+      "title": "Fazer exercícios",
+      "description": "30 minutos de exercícios físicos",
+      "completed": true
+    }
+  ]
+}
