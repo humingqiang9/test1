@@ -1,0 +1,14 @@
+{
+  "name": "date-formatter-example",
+  "version": "1.0.0",
+  "description": "Exemplo de formatação de data com salvamento em arquivo",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test.js"
+  },
+  "keywords": ["date", "format", "javascript"],
+  "author": "Assistant",
+  "license": "MIT",
+  "dependencies": {}
+}
