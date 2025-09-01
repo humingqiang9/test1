@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <appSettings>
+        <setting name="AppName" value="MyApplication" />
+        <setting name="Version" value="1.0.0" />
+        <setting name="DebugMode" value="true" />
+        <setting name="MaxUsers" value="100" />
+        <setting name="DatabaseConnection" value="Server=localhost;Database=MyAppDB;Uid=user;Pwd=pass;" />
+    </appSettings>
+    
+    <logging>
+        <level>INFO</level>
+        <file>logs/app.log</file>
+        <maxFileSize>10MB</maxFileSize>
+    </logging>
+    
+    <security>
+        <encryptionKey>ABC123XYZ</encryptionKey>
+        <sessionTimeout>30</sessionTimeout>
+    </security>
+</configuration>
