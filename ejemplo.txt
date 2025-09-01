@@ -1,0 +1,3 @@
+Hola, este es un archivo de ejemplo.
+Estamos probando la lectura de archivos en Node.js.
+¡Funciona correctamente!
