@@ -34,8 +34,13 @@ def generate_qr_code(url):
     return filename
 
 if __name__ == "__main__":
-    # Example URL (you can change this to any URL you want)
-    url = "https://www.example.com"
+    # Get URL from user input
+    url = input("Enter the URL to generate QR code for: ")
+    
+    # If no URL is provided, use a default one
+    if not url:
+        url = "https://www.example.com"
+        print("No URL provided. Using default URL: https://www.example.com")
     
     # Generate QR code and save it
     filename = generate_qr_code(url)
