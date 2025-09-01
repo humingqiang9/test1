@@ -1,0 +1,30 @@
+# Database Configuration
+database:
+  # Connection settings
+  host: localhost
+  port: 5432
+  name: myapp_db
+  user: db_user
+  password: secure_password123
+  
+  # Connection pool settings
+  pool:
+    min: 5
+    max: 20
+    acquire_timeout: 60000
+    create_timeout: 30000
+    destroy_timeout: 5000
+    idle_timeout: 30000
+    create_retry_interval: 200
+  
+  # SSL settings
+  ssl:
+    enabled: false
+    ca_file: ""
+    cert_file: ""
+    key_file: ""
+  
+  # Additional options
+  options:
+    retry_attempts: 3
+    retry_delay: 1000
