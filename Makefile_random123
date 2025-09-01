@@ -1,0 +1,27 @@
+# Simple Makefile for compiling a C program
+
+# Compiler
+CC = gcc
+
+# Compiler flags
+CFLAGS = -Wall -Wextra -std=c99
+
+# Target executable name
+TARGET = my_program
+
+# Source file
+SOURCE = main.c
+
+# Default target
+all: $(TARGET)
+
+# Rule to build the target
+$(TARGET): $(SOURCE)
+	$(CC) $(CFLAGS) -o $(TARGET) $(SOURCE)
+
+# Clean build artifacts
+clean:
+	rm -f $(TARGET)
+
+# Rebuild the project
+rebuild: clean all
