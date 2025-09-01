@@ -1,0 +1,3 @@
+Este es un archivo de ejemplo.
+Contiene varias líneas de texto.
+El script de Node.js leerá este archivo y mostrará su contenido.
