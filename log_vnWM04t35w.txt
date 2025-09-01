@@ -1,0 +1,10 @@
+[2025-09-01 10:15:23] ERROR: Database connection timeout - retrying in 5 seconds
+[2025-09-01 10:15:28] ERROR: Database connection failed after 3 retries
+[2025-09-01 10:16:01] WARN: High memory usage detected (85% of capacity)
+[2025-09-01 10:17:45] ERROR: Failed to process user request #1001 - invalid input data
+[2025-09-01 10:18:22] FATAL: Out of memory exception in worker process
+[2025-09-01 10:19:05] ERROR: Unable to reach external API service - timeout
+[2025-09-01 10:20:33] WARN: Disk space running low (15% remaining)
+[2025-09-01 10:22:17] ERROR: Authentication failed for user 'admin' - invalid credentials
+[2025-09-01 10:25:44] ERROR: Cache service unavailable - falling back to database
+[2025-09-01 10:27:11] FATAL: Application pool crash detected - restarting services
