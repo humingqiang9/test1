@@ -1,0 +1,13 @@
+total 29
+drwxrwxrwx 1 root root  4096 Jan  1  1970 .
+drwxr-xr-x 1 root root  4096 Sep  1 14:39 ..
+drwxrwxrwx 1 root root  4096 Sep  1 14:39 .git
+-rwxrwxrwx 1 root root   349 Sep  1 14:39 .gitignore
+-rwxrwxrwx 1 root root   123 Sep  1 14:39 HelloWorld.java
+-rwxrwxrwx 1 root root 11357 Sep  1 14:39 LICENSE
+-rwxrwxrwx 1 root root   573 Sep  1 14:39 Makefile
+-rwxrwxrwx 1 root root   233 Sep  1 14:40 list_files.sh
+-rwxrwxrwx 1 root root     0 Sep  1 14:40 list_files_1i7pkk.txt
+-rwxrwxrwx 1 root root    46 Sep  1 14:39 random_hello_42.py
+-rwxrwxrwx 1 root root   257 Sep  1 14:39 sample_script.py
+-rwxrwxrwx 1 root root   458 Sep  1 14:39 test_sample_script.py
