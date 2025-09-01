@@ -1,0 +1,14 @@
+2025-09-02 10:00:01,450 - INFO - User 'alice' logged in from 192.168.1.10
+2025-09-02 10:00:02,123 - INFO - User 'bob' logged in from 192.168.1.15
+2025-09-02 10:05:15,678 - WARNING - Failed login attempt for user 'eve' from 203.0.113.5
+2025-09-02 10:10:42,901 - INFO - File 'report_q3.xlsx' uploaded by user 'alice'
+2025-09-02 10:15:22,005 - ERROR - Database connection timeout
+2025-09-02 10:15:23,555 - INFO - Database reconnected successfully
+2025-09-02 10:20:00,001 - INFO - User 'charlie' logged in from 192.168.1.20
+2025-09-02 10:25:30,200 - WARNING - Large data request from user 'bob' (size: 1.2GB)
+2025-09-02 10:30:10,888 - INFO - Scheduled backup started
+2025-09-02 10:35:59,999 - INFO - Scheduled backup completed
+2025-09-02 10:40:11,111 - ERROR - Permission denied for user 'charlie' accessing /admin
+2025-09-02 10:45:25,250 - INFO - User 'eve' logged in from 203.0.113.5
+2025-09-02 10:50:33,333 - INFO - User 'alice' logged out
+2025-09-02 10:55:44,444 - INFO - User 'bob' logged out
