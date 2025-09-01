@@ -1,0 +1,38 @@
+[
+    {
+        "name": "John Doe",
+        "age": "35",
+        "city": "New York",
+        "country": "USA"
+    },
+    {
+        "name": "Jane Smith",
+        "age": "28",
+        "city": "Los Angeles",
+        "country": "USA"
+    },
+    {
+        "name": "Bob Johnson",
+        "age": "42",
+        "city": "Chicago",
+        "country": "USA"
+    },
+    {
+        "name": "Alice Brown",
+        "age": "31",
+        "city": "London",
+        "country": "UK"
+    },
+    {
+        "name": "Charlie Wilson",
+        "age": "25",
+        "city": "Toronto",
+        "country": "Canada"
+    },
+    {
+        "name": "Diana Lee",
+        "age": "29",
+        "city": "Sydney",
+        "country": "Australia"
+    }
+]
