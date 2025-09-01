@@ -1,0 +1,11 @@
+total 36
+drwxrwxrwx 1 root root  4096 Jan  1  1970 .
+drwxr-xr-x 1 root root  4096 Sep  1 10:34 ..
+drwxrwxrwx 1 root root  4096 Sep  1 10:34 .git
+-rwxrwxrwx 1 root root   349 Sep  1 10:34 .gitignore
+-rwxrwxrwx 1 root root 11357 Sep  1 10:34 LICENSE
+drwxrwxrwx 1 root root  4096 Sep  1 10:34 image_downloader
+-rwxrwxrwx 1 root root   233 Sep  1 10:35 list_files.sh
+-rwxrwxrwx 1 root root     0 Sep  1 10:35 list_files_bt1OJJ.txt
+drwxrwxrwx 1 root root  4096 Sep  1 10:34 react_app
+-rwxrwxrwx 1 root root   493 Sep  1 10:34 server_config_2190.json
