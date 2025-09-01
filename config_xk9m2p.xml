@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <appSettings>
+        <setting name="AppName" value="MyApplication" />
+        <setting name="Version" value="1.0.0" />
+        <setting name="DebugMode" value="true" />
+        <setting name="MaxRetries" value="3" />
+        <setting name="Timeout" value="30" />
+    </appSettings>
+    
+    <database>
+        <connectionString>Server=localhost;Database=myapp;User Id=admin;Password=secret;</connectionString>
+        <provider>SQLServer</provider>
+        <timeout>60</timeout>
+    </database>
+    
+    <logging>
+        <level>Info</level>
+        <file>/var/log/myapp.log</file>
+        <maxSize>10MB</maxSize>
+    </logging>
+    
+    <security>
+        <encryptionKey>ABC123XYZ</encryptionKey>
+        <tokenExpiration>24</tokenExpiration>
+    </security>
+</configuration>
