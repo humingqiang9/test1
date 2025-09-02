@@ -1,0 +1,2 @@
+Execution time: 0.500210 seconds
+No exceptions occurred
