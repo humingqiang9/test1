@@ -1,0 +1,39 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Comprar mantimentos",
+      "description": "Comprar leite, pão, ovos e frutas",
+      "completed": false,
+      "priority": "high"
+    },
+    {
+      "id": 2,
+      "title": "Reunião com equipe",
+      "description": "Reunião semanal de status do projeto",
+      "completed": false,
+      "priority": "medium"
+    },
+    {
+      "id": 3,
+      "title": "Enviar relatório",
+      "description": "Enviar relatório mensal para o gerente",
+      "completed": true,
+      "priority": "high"
+    },
+    {
+      "id": 4,
+      "title": "Agendar consulta médica",
+      "description": "Marcar consulta com o dentista",
+      "completed": false,
+      "priority": "low"
+    },
+    {
+      "id": 5,
+      "title": "Estudar novo framework",
+      "description": "Dedicar 2 horas para aprender React",
+      "completed": false,
+      "priority": "medium"
+    }
+  ]
+}
