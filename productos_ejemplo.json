@@ -1,0 +1,19 @@
+{
+  "productos": [
+    {
+      "nombre": "Portátil Gamer",
+      "precio": 1200.99,
+      "categoria": "Electrónica"
+    },
+    {
+      "nombre": "Libro de Python",
+      "precio": 25.50,
+      "categoria": "Libros"
+    },
+    {
+      "nombre": "Auriculares Inalámbricos",
+      "precio": 80.00,
+      "categoria": "Accesorios"
+    }
+  ]
+}
