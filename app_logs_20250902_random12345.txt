@@ -1,0 +1,15 @@
+2025-09-02 10:00:01,INFO,User login successful for user 'alice'
+2025-09-02 10:05:23,DEBUG,Processing request ID: abc-123
+2025-09-02 10:10:45,WARNING,Cache miss for key 'user_preferences_456'
+2025-09-02 10:15:12,INFO,Data export job started
+2025-09-02 10:20:37,ERROR,Database connection failed - retrying in 5 seconds
+2025-09-02 10:21:02,INFO,Database reconnected successfully
+2025-09-02 10:25:59,DEBUG,API response time: 142ms
+2025-09-02 10:30:11,INFO,User 'bob' updated profile settings
+2025-09-02 10:35:44,WARNING,High memory usage detected: 85%
+2025-09-02 10:40:28,ERROR,Failed to send email notification to user 'charlie'
+2025-09-02 10:45:05,INFO,Scheduled backup completed
+2025-09-02 10:50:33,DEBUG,Loaded configuration from file '/etc/app/config.json'
+2025-09-02 10:55:17,INFO,User 'diana' uploaded file 'report.pdf'
+2025-09-02 11:00:01,WARNING,API rate limit approaching for client 'mobile-app-v2'
+2025-09-02 11:05:29,ERROR,Unhandled exception in module 'payment_processor'
