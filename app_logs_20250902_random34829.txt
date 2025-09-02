@@ -1,0 +1,15 @@
+2025-09-02 10:15:23 INFO User login successful for user123
+2025-09-02 10:15:25 INFO Dashboard loaded successfully
+2025-09-02 10:16:01 WARNING High memory usage detected (85%)
+2025-09-02 10:16:45 INFO User uploaded file document.pdf
+2025-09-02 10:17:12 ERROR Failed to process payment transaction ID: PAY-789456
+2025-09-02 10:17:15 INFO Retry attempt 1 for payment processing
+2025-09-02 10:17:20 INFO Retry attempt 2 for payment processing
+2025-09-02 10:17:25 INFO Payment processed successfully on retry
+2025-09-02 10:18:30 INFO User navigated to settings page
+2025-09-02 10:19:05 INFO User updated profile information
+2025-09-02 10:20:10 WARNING Database connection pool 90% utilized
+2025-09-02 10:21:35 INFO User logged out
+2025-09-02 10:22:10 INFO Scheduled backup job started
+2025-09-02 10:25:45 INFO Backup job completed successfully
+2025-09-02 10:26:00 ERROR Failed to send notification email to user456@example.com
