@@ -1,0 +1,3 @@
+Largest file found: /workspace/.git/objects/pack/pack-0aac9701e6002a4fcd39e6c7711fe669f9bd51f9.pack
+File size: 581.49 KB (595443 bytes)
+Directory searched: /workspace
