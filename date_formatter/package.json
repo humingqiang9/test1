@@ -1,0 +1,12 @@
+{
+  "name": "date-formatter",
+  "version": "1.0.0",
+  "description": "A simple date formatter that saves dates in DD/MM/AAAA format with random filenames",
+  "main": "dateFormatter.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": ["date", "format", "save"],
+  "author": "Assistant",
+  "license": "MIT"
+}
