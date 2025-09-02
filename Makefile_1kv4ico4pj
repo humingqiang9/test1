@@ -1,0 +1,72 @@
+# Makefile for Python Project
+
+# Variables
+PYTHON := python3
+PIP := pip
+TEST_DIR := tests
+SRC_DIR := .
+PYTHON_SCRIPTS := $(wildcard *.py)
+
+# Default target
+.PHONY: help
+help:
+	@echo "Available targets:"
+	@echo "  run              - Run the main Python script"
+	@echo "  run-timer        - Run the timer context manager example"
+	@echo "  run-deleter      - Run the delete old files script"
+	@echo "  test             - Run all tests"
+	@echo "  install          - Install dependencies"
+	@echo "  clean            - Clean generated files"
+	@echo "  help             - Show this help message"
+
+# Run the main Python script (assuming timer_context_manager_example.py is the main script)
+.PHONY: run
+run:
+	$(PYTHON) timer_context_manager_example.py
+
+# Run the timer context manager example
+.PHONY: run-timer
+run-timer:
+	$(PYTHON) timer_context_manager_example.py
+
+# Run the delete old files script
+.PHONY: run-deleter
+run-deleter:
+	$(PYTHON) delete_old_files_*.py --help
+
+# Run tests
+.PHONY: test
+test:
+	@echo "Running tests..."
+	$(PYTHON) -m pytest $(TEST_DIR) -v || echo "No pytest tests found, running with unittest..."
+	$(PYTHON) -m unittest discover -s $(TEST_DIR) -v
+
+# Install dependencies
+.PHONY: install
+install:
+	$(PIP) install -r requirements.txt || echo "No requirements.txt found"
+
+# Clean generated files
+.PHONY: clean
+clean:
+	@echo "Cleaning up generated files..."
+	rm -f *.txt  # Remove any generated txt files from timer
+	find . -name "*.pyc" -delete
+	find . -name "__pycache__" -type d -exec rm -rf {} +
+	rm -f .coverage
+	rm -rf htmlcov/
+	rm -rf .pytest_cache/
+
+# Create a test directory if it doesn't exist
+.PHONY: init
+init:
+	mkdir -p $(TEST_DIR)
+	@echo "Test directory created."
+
+# List all Python files
+.PHONY: list-scripts
+list-scripts:
+	@echo "Python scripts in current directory:"
+	@for script in $(PYTHON_SCRIPTS); do \
+		echo "  - $$script"; \
+	done
