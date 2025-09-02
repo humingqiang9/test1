@@ -1,0 +1,24 @@
+{
+  "server": {
+    "host": "192.168.1.100",
+    "port": 8080,
+    "ssl": true,
+    "max_connections": 1000
+  },
+  "database": {
+    "host": "db.example.com",
+    "port": 5432,
+    "name": "myapp_db",
+    "username": "db_user",
+    "password": "secure_password"
+  },
+  "cache": {
+    "provider": "redis",
+    "host": "cache.example.com",
+    "port": 6379
+  },
+  "logging": {
+    "level": "info",
+    "file": "/var/log/myapp.log"
+  }
+}
