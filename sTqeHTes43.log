@@ -1,0 +1,10 @@
+[2025-09-03 10:15:23] ERROR: Falha na conexão com o banco de dados. Host: db-server-01, Porta: 5432
+[2025-09-03 10:16:01] WARN: Tempo de resposta lento detectado no serviço de autenticação. Latência: 2450ms
+[2025-09-03 10:17:33] ERROR: Arquivo de configuração não encontrado. Caminho: /etc/myapp/config.json
+[2025-09-03 10:18:45] FATAL: Erro crítico na inicialização do sistema. Componente: PaymentGateway
+[2025-09-03 10:20:12] ERROR: Permissão negada ao acessar o diretório. Diretório: /var/log/applications, Usuário: appuser
+[2025-09-03 10:22:56] WARN: Uso de memória acima do limite. Uso atual: 87%, Limite: 80%
+[2025-09-03 10:25:03] ERROR: Timeout ao chamar serviço externo. URL: https://api.externa.com/dados, Timeout: 30s
+[2025-09-03 10:27:18] INFO: Aplicação reiniciada com sucesso após falha.
+[2025-09-03 10:30:44] ERROR: Erro de parsing no arquivo JSON. Arquivo: users_data.json, Linha: 142
+[2025-09-03 10:33:21] WARN: Conexão com o cache Redis perdida temporariamente.
