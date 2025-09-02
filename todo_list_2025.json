@@ -1,0 +1,39 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Comprar mantimentos",
+      "description": "Comprar leite, pão, ovos e frutas",
+      "completed": false,
+      "priority": "high"
+    },
+    {
+      "id": 2,
+      "title": "Reunião com equipe",
+      "description": "Reunião semanal de planejamento",
+      "completed": false,
+      "priority": "high"
+    },
+    {
+      "id": 3,
+      "title": "Atualizar currículo",
+      "description": "Revisar experiências e habilidades",
+      "completed": true,
+      "priority": "medium"
+    },
+    {
+      "id": 4,
+      "title": "Ligar para dentista",
+      "description": "Agendar consulta de rotina",
+      "completed": false,
+      "priority": "low"
+    },
+    {
+      "id": 5,
+      "title": "Estudar JavaScript",
+      "description": "Praticar conceitos de async/await",
+      "completed": false,
+      "priority": "medium"
+    }
+  ]
+}
