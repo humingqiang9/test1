@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<applicationConfiguration>
+    <appName>MyAwesomeApp</appName>
+    <version>1.2.5</version>
+    <environment>production</environment>
+    <database>
+        <host>db.server.com</host>
+        <port>5432</port>
+        <name>myapp_db</name>
+        <username>app_user</username>
+        <password>secure_password</password>
+    </database>
+    <api>
+        <endpoint>https://api.myawesomeapp.com/v1</endpoint>
+        <timeout>30</timeout>
+        <retries>3</retries>
+    </api>
+    <features>
+        <feature name="userAuthentication" enabled="true"/>
+        <feature name="dataAnalytics" enabled="false"/>
+        <feature name="pushNotifications" enabled="true"/>
+    </features>
+    <logging>
+        <level>INFO</level>
+        <file>/var/log/myawesomeapp/app.log</file>
+        <maxFileSize>10MB</maxFileSize>
+    </logging>
+</applicationConfiguration>
