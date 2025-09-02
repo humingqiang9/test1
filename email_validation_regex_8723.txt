@@ -1,0 +1,13 @@
+Email Validation Regex Pattern:
+^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$
+
+Explanation:
+- ^ : Start of string anchor
+- [a-zA-Z0-9._%+-]+ : Local part (before @) - one or more characters including letters, numbers, and common special characters
+- @ : The literal @ symbol (required in all email addresses)
+- [a-zA-Z0-9.-]+ : Domain name part - one or more characters including letters, numbers, dots, and hyphens
+- \. : A literal dot (escaped because . is a special regex character)
+- [a-zA-Z]{2,} : Top-level domain (TLD) - at least 2 letters
+- $ : End of string anchor
+
+This pattern will validate most common email formats, though it's worth noting that the full RFC 5322 specification for email addresses is much more complex.
