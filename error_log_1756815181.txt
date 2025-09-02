@@ -1,0 +1,10 @@
+[2025-09-02 10:00:00] ERROR: Database connection failed - Retrying in 5 seconds...
+[2025-09-02 10:00:05] ERROR: Database connection failed - Retry attempt 1 failed.
+[2025-09-02 10:00:10] ERROR: Database connection failed - Retry attempt 2 failed.
+[2025-09-02 10:00:15] CRITICAL: Unable to connect to database after 3 attempts.
+[2025-09-02 10:05:00] WARNING: High memory usage detected (85%).
+[2025-09-02 10:10:00] ERROR: Failed to send email notification to user.
+[2025-09-02 10:15:00] INFO: Scheduled maintenance task completed.
+[2025-09-02 10:20:00] ERROR: Invalid user input received in form submission.
+[2025-09-02 10:25:00] CRITICAL: Application crash detected - Restarting service.
+[2025-09-02 10:30:00] ERROR: Timeout while waiting for external API response.
