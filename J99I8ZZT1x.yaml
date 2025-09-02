@@ -1,0 +1,31 @@
+# 数据库配置文件
+
+database:
+  # 数据库类型
+  type: postgresql
+  
+  # 连接信息
+  host: localhost
+  port: 5432
+  
+  # 数据库名称
+  name: myapp_db
+  
+  # 认证信息
+  username: db_user
+  password: db_password
+  
+  # 连接池设置
+  pool:
+    min: 5
+    max: 20
+    acquire: 30000
+    idle: 10000
+  
+  # SSL设置
+  ssl: false
+  
+  # 其他选项
+  options:
+    charset: utf8
+    timezone: UTC
