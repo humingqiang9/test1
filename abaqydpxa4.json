@@ -1,0 +1,26 @@
+[
+    {
+        "name": "John Doe",
+        "age": "35",
+        "city": "New York",
+        "occupation": "Engineer"
+    },
+    {
+        "name": "Jane Smith",
+        "age": "28",
+        "city": "Los Angeles",
+        "occupation": "Designer"
+    },
+    {
+        "name": "Mike Johnson",
+        "age": "42",
+        "city": "Chicago",
+        "occupation": "Teacher"
+    },
+    {
+        "name": "Emily Brown",
+        "age": "31",
+        "city": "Houston",
+        "occupation": "Doctor"
+    }
+]
