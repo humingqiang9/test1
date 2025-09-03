@@ -1,0 +1,28 @@
+{
+  "server": {
+    "host": "0.0.0.0",
+    "port": 8080,
+    "ssl": {
+      "enabled": true,
+      "certificate": "/path/to/certificate.pem",
+      "key": "/path/to/private.key"
+    }
+  },
+  "database": {
+    "host": "localhost",
+    "port": 5432,
+    "name": "myapp_db",
+    "username": "db_user",
+    "password": "secure_password"
+  },
+  "logging": {
+    "level": "INFO",
+    "file": "/var/log/myapp.log",
+    "max_size": "100MB"
+  },
+  "features": {
+    "enable_cache": true,
+    "cache_ttl": 3600,
+    "enable_metrics": false
+  }
+}
