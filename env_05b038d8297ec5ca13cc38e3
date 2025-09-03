@@ -1,0 +1,17 @@
+# Ejemplo de archivo .env con variables de entorno
+
+# Credenciales de la base de datos
+DB_HOST=localhost
+DB_PORT=5432
+DB_NAME=myapp_db
+DB_USER=myuser
+DB_PASSWORD=supersecretpassword
+
+# Configuración de la API
+API_BASE_URL=https://api.example.com/v1
+API_KEY=sk-abcdefghijklmnopqrstuvwxyz123456
+
+# Configuración de la aplicación
+DEBUG=True
+LOG_LEVEL=INFO
+SECRET_KEY=mi_clave_secreta_muy_larga_y_aleatoria_12345!
