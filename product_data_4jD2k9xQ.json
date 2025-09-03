@@ -1,0 +1,29 @@
+{
+  "products": [
+    {
+      "nombre": "Laptop Gamer",
+      "precio": 1200.99,
+      "categoria": "Electrónica"
+    },
+    {
+      "nombre": "Libro de Python",
+      "precio": 29.95,
+      "categoria": "Educación"
+    },
+    {
+      "nombre": "Cafetera",
+      "precio": 89.50,
+      "categoria": "Hogar"
+    },
+    {
+      "nombre": "Zapatillas deportivas",
+      "precio": 75.00,
+      "categoria": "Ropa y Accesorios"
+    },
+    {
+      "nombre": "Set de utensilios de cocina",
+      "precio": 45.99,
+      "categoria": "Hogar"
+    }
+  ]
+}
