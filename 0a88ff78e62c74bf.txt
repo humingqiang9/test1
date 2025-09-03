@@ -1,0 +1,12 @@
+total 33
+drwxrwxrwx 1 root root  4096 Jan  1  1970 .
+drwxr-xr-x 1 root root  4096 Sep  3 12:48 ..
+drwxrwxrwx 1 root root  4096 Sep  3 12:48 .git
+-rwxrwxrwx 1 root root   349 Sep  3 12:49 .gitignore
+-rwxrwxrwx 1 root root     0 Sep  3 12:49 0a88ff78e62c74bf.txt
+-rwxrwxrwx 1 root root 11357 Sep  3 12:49 LICENSE
+-rwxrwxrwx 1 root root   573 Sep  3 12:49 Makefile
+-rwxrwxrwx 1 root root   218 Sep  3 12:49 list_files.sh
+drwxrwxrwx 1 root root  4096 Sep  3 12:49 qak1dfyn2e768lnxhy9frwif7zy1dryg
+-rwxrwxrwx 1 root root   257 Sep  3 12:49 sample_script.py
+-rwxrwxrwx 1 root root   458 Sep  3 12:49 test_sample_script.py
