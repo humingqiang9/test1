@@ -1,0 +1,43 @@
+# Example Web Application Configuration
+
+server:
+  host: "0.0.0.0"
+  port: 8080
+  debug: false
+
+database:
+  host: "localhost"
+  port: 5432
+  name: "myapp_db"
+  user: "db_user"
+  password: "secure_password"
+  ssl_mode: "require"
+
+redis:
+  host: "redis.internal"
+  port: 6379
+  db: 0
+
+features:
+  enable_new_ui: true
+  enable_beta_features: false
+  max_upload_size_mb: 100
+
+logging:
+  level: "info"
+  format: "json"
+  output: "/var/log/myapp/app.log"
+
+external_apis:
+  payment_gateway:
+    url: "https://api.payment.example.com"
+    api_key: "secret_key_12345"
+    timeout_seconds: 30
+  email_service:
+    provider: "mailgun"
+    domain: "mg.myapp.com"
+    api_key: "key-abcdef123456"
+
+secrets:
+  jwt_secret: "super_secret_jwt_key"
+  encryption_key: "32_byte_encryption_key_here!!"
