@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<application-config>
+  <app-name>MyApplication</app-name>
+  <version>1.0.0</version>
+  <environment>production</environment>
+  
+  <database>
+    <host>localhost</host>
+    <port>5432</port>
+    <name>myapp_db</name>
+    <username>admin</username>
+    <password>secretpassword</password>
+  </database>
+  
+  <server>
+    <port>8080</port>
+    <max-threads>100</max-threads>
+    <timeout>30</timeout>
+  </server>
+  
+  <features>
+    <feature name="logging" enabled="true"/>
+    <feature name="debug-mode" enabled="false"/>
+    <feature name="cache" enabled="true"/>
+  </features>
+  
+  <logging>
+    <level>INFO</level>
+    <file>/var/log/myapp.log</file>
+    <max-size>10MB</max-size>
+  </logging>
+</application-config>
