@@ -1,0 +1,8 @@
+[2023-06-15 10:23:45] ERROR: Database connection failed - Unable to connect to host db-server-01
+[2023-06-15 10:24:12] WARN: High memory usage detected - Usage at 87%
+[2023-06-15 10:25:01] ERROR: Authentication failed for user admin
+[2023-06-15 10:26:30] INFO: System backup completed successfully
+[2023-06-15 10:27:15] ERROR: File not found - /var/www/html/config.xml
+[2023-06-15 10:28:02] CRITICAL: Application crash detected - Segmentation fault in module processor
+[2023-06-15 10:29:45] WARN: Disk space low - 92% usage on /dev/sda1
+[2023-06-15 10:30:22] ERROR: Timeout while connecting to external API - service unavailable
