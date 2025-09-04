@@ -1,0 +1,41 @@
+# Makefile for C++ project
+
+# Compiler and flags
+CXX = g++
+CXXFLAGS = -std=c++11 -Wall -Wextra -g
+
+# Directories
+SRCDIR = src
+BUILDDIR = build
+
+# Targets
+TARGET = $(BUILDDIR)/main
+TEST_TARGET = $(BUILDDIR)/test
+
+# Default target
+all: build
+
+# Build target
+build: $(TARGET)
+
+$(TARGET): $(BUILDDIR)/main.o
+	$(CXX) $(CXXFLAGS) -o $@ $<
+
+# Test target
+test: $(TEST_TARGET)
+	./$(TEST_TARGET)
+
+$(TEST_TARGET): $(BUILDDIR)/test.o
+	$(CXX) $(CXXFLAGS) -o $@ $<
+
+# Generic rule for object files
+$(BUILDDIR)/%.o: $(SRCDIR)/%.cpp
+	@mkdir -p $(BUILDDIR)
+	$(CXX) $(CXXFLAGS) -c $< -o $@
+
+# Clean target
+clean:
+	rm -rf $(BUILDDIR)
+
+# Phony targets
+.PHONY: all build test clean
