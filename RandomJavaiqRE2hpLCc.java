@@ -1,0 +1,5 @@
+public class RandomJavaiqRE2hpLCc {
+    public static void main(String[] args) {
+        System.out.println("Привет, Java!");
+    }
+}
