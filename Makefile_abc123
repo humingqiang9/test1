@@ -1,0 +1,23 @@
+# A simple Makefile to compile a C program
+
+CC = gcc
+CFLAGS = -Wall -Wextra -std=c99
+
+# The target executable
+TARGET = hello
+# The source file
+SOURCE = hello.c
+
+# Default target
+all: $(TARGET)
+
+# Rule to compile the C program
+$(TARGET): $(SOURCE)
+	$(CC) $(CFLAGS) -o $(TARGET) $(SOURCE)
+
+# Clean up generated files
+clean:
+	rm -f $(TARGET)
+
+# Phony targets
+.PHONY: all clean
