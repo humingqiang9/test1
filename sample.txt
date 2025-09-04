@@ -1,0 +1,5 @@
+This is a sample text file.
+This file is for testing the word frequency counter.
+The word "this" appears twice in this file.
+The word "file" also appears multiple times.
+We'll use this sample to verify that our Perl script works correctly.
