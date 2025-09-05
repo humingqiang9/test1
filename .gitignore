@@ -39,3 +39,16 @@
 
 # debug information files
 *.dwo
+
+# LaTeX build artifacts
+*.aux
+*.toc
+*.log
+*.out
+*.bbl
+*.blg
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
