@@ -39,3 +39,6 @@
 
 # debug information files
 *.dwo
+
+# Fortran source files (added based on changed files list)
+*.f90
