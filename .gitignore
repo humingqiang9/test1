@@ -39,3 +39,19 @@
 
 # debug information files
 *.dwo
+
+# Julia specific
+*.jl.cov
+*.jl.mem
+*_jll.jl
+
+# Ignore Julia packages and build artifacts
+julia_projects/.Julia*
+julia_projects/LocalPreferences.toml
+julia_projects/Manifest.toml
+julia_projects/packages/
+julia_projects/artifacts/
+julia_projects/compiled/
+
+# Ignore downloaded Julia binaries
+julia_projects/julia-*-linux-x86_64.tar.gz
