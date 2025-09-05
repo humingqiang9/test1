@@ -39,3 +39,17 @@
 
 # debug information files
 *.dwo
+
+# Java
+*.class
+*.jar
+
+# Java Project specific backup files
+*.bak
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
