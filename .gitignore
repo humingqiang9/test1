@@ -39,3 +39,12 @@
 
 # debug information files
 *.dwo
+
+# F# build artifacts
+*.fsproj.proj-info
+**/obj/
+**/bin/
+
+# F# package artifacts
+**/packages/
+**/paket-files/
