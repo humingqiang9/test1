@@ -17,10 +17,13 @@
 # Debugger Files
 *.pdb
 
-# Compiled Dynamic libraries
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
 *.so
-*.dylib
-*.dll
 
 # Fortran module files
 *.mod
@@ -39,3 +42,15 @@
 
 # debug information files
 *.dwo
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+.env/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
