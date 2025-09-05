@@ -39,3 +39,9 @@
 
 # debug information files
 *.dwo
+
+# Perl-specific artifacts
+*.pl~
+
+# Backup files
+*~
