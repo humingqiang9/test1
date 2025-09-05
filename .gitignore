@@ -39,3 +39,20 @@
 
 # debug information files
 *.dwo
+
+# Node.js dependencies
+node_modules/
+
+# Angular build artifacts
+dist/
+tmp/
+
+# Environment files
+.env
+
+# IDE files
+.vscode/
+.idea/
+
+# Log files
+*.log
