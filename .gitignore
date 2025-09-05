@@ -39,3 +39,21 @@
 
 # debug information files
 *.dwo
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Node.js
+node_modules/
+
+# Venv
+venv/
+.env
+
+# Build directories
+dist/
+build/
