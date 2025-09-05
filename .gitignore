@@ -39,3 +39,14 @@
 
 # debug information files
 *.dwo
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.pyc
+
+# Database
+*.db
