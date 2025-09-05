@@ -39,3 +39,27 @@
 
 # debug information files
 *.dwo
+
+# Ignore Jenkinsfiles with random suffixes
+Jenkinsfile_*
+
+# Node.js / npm
+node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+build/
+dist/
+*.egg-info/
+.eggs/
+eggs/
+develop-eggs/
+sdist/
+wheels/
+
+# Virtual Environments
+venv/
+.env
+.venv
