@@ -39,3 +39,19 @@
 
 # debug information files
 *.dwo
+
+# Ignore node_modules directory
+node_modules/
+
+# Ignore log files
+*.log
+
+# Ignore common build and temporary directories
+dist/
+build/
+tmp/
+temp/
+
+# Ignore OS-generated files
+.DS_Store
+Thumbs.db
