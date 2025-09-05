@@ -39,3 +39,26 @@
 
 # debug information files
 *.dwo
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+.venv/
+.pytest_cache/
+
+# Go
+*.exe
+*.exe~
+
+# Node
+node_modules/
+
+# General
+dist/
+build/
