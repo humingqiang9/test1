@@ -39,3 +39,6 @@
 
 # debug information files
 *.dwo
+
+# Ignore HTML files, as they are likely build artifacts or documentation in this context
+*.html
