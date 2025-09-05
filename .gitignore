@@ -39,3 +39,7 @@
 
 # debug information files
 *.dwo
+
+# MATLAB binary files
+*.mat
+*.mex*
