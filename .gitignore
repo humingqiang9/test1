@@ -39,3 +39,22 @@
 
 # debug information files
 *.dwo
+
+# Node.js specific
+node_modules/
+dist/
+build/
+*.log
+.env
+.nyc_output/
+coverage/
+.nyc_output/
+.coverage/
+.cache/
+.parcel-cache/
+.next/
+.nuxt/
+.vuepress/dist/
+.serverless/
+.fusebox/
+.dynamodb/
