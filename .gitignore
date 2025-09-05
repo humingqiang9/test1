@@ -39,3 +39,12 @@
 
 # debug information files
 *.dwo
+
+# Python specific
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+.gitignore.swp
