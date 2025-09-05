@@ -39,3 +39,31 @@
 
 # debug information files
 *.dwo
+
+# LaTeX auxiliary files
+*.aux
+*.lof
+*.log
+*.lot
+*.fls
+*.out
+*.toc
+*.fmt
+*.fot
+*.cb
+*.cb2
+*.pdfsync
+*.bbl
+*.bcf
+*.blg
+*.run.xml
+
+# General build artifacts and installed modules
+node_modules/
+venv/
+dist/
+build/
+__pycache__/
+*.pyc
+*.class
+*.o
