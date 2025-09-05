@@ -6,6 +6,7 @@
 *.lo
 *.o
 *.obj
+*.class
 
 # Precompiled Headers
 *.gch
@@ -39,3 +40,12 @@
 
 # debug information files
 *.dwo
+
+# Scala build directory
+.scala_dependencies
+
+# Node.js dependencies
+node_modules/
+
+# Log files
+*.log
