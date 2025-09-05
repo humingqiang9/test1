@@ -39,3 +39,6 @@
 
 # debug information files
 *.dwo
+
+# Ignore JSON files that look like bb8f120c9e0d3cc0.json
+*.json
