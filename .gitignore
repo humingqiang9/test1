@@ -39,3 +39,10 @@
 
 # debug information files
 *.dwo
+
+# Ruby specific
+*.rbx
+*.rbxl
+
+# Ignore specific generated Ruby file
+factorial_1757072162633723290.rb
