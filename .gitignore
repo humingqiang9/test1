@@ -55,6 +55,8 @@ ENV/
 # Go
 *.exe
 *.exe~
+# Ignore compiled Go binaries, which have no extension
+/mqHVLzHp6i.go
 
 # Node
 node_modules/
