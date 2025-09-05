@@ -39,3 +39,6 @@
 
 # debug information files
 *.dwo
+
+# Ignore TOML files, as they may contain sensitive configuration
+*.toml
