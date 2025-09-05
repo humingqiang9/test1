@@ -39,3 +39,52 @@
 
 # debug information files
 *.dwo
+
+# Build directories (common conventions)
+/build/
+/bin/
+/obj/
+/dist/
+
+# Makefile generated files
+/Makefile.in
+/configure
+
+# CMake build directories and files
+/CMakeFiles/
+/CMakeCache.txt
+/cmake_install.cmake
+/compile_commands.json
+
+# Ninja build files
+*.ninja
+build.ninja
+.ninja_log
+
+# Meson build directories
+/builddir/
+
+# SCons build files
+.sconsign.dblite
+
+# IDE specific files
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Tags
+tags
+TAGS
+GRTAGS
+GSYMS
+GPATH
+
+# Debugging files
+core
+core.*
+*.core
+
+# Valgrind
+vgcore.*
