@@ -39,3 +39,55 @@
 
 # debug information files
 *.dwo
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.pyenv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# LaTeX auxiliaries and logs
+*.aux
+*.lof
+*.log
+*.lot
+*.fls
+*.out
+*.toc
+*.fmt
+*.fot
+*.cb
+*.cb2
+.*.lb
+*.bbl
+*.bcf
+*.blg
+*-blx.aux
+*-blx.bib
+*.run.xml
+*.fdb_latexmk
+*.synctex.gz
+*.xdv
+# *.pdf # Keep PDFs
+
+# Specific generated LaTeX files to ignore
+IxJDxqx7RC.tex
+random_document_*.tex
+
+# Dist and Build
+dist/
+build/
