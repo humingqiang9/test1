@@ -39,3 +39,9 @@
 
 # debug information files
 *.dwo
+
+# TypeScript build artifacts
+*.tsbuildinfo
+
+# Ignore specific added files if they are build artifacts
+c612c17d3dd2abe8dffb613ba3e3d701.ts
