@@ -39,3 +39,12 @@
 
 # debug information files
 *.dwo
+
+# R specific
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+
+# Data files
+*.csv
