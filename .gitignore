@@ -39,3 +39,37 @@
 
 # debug information files
 *.dwo
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+.coverage
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Java/Scala
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+*.bin
+*.classfiles/
+
+# Scala
+.scala_dependencies
+.worksheet
+.sc
+
+# Build systems
+target/
+.project
+.classpath
+*.launch
+.settings/
