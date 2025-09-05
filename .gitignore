@@ -39,3 +39,13 @@
 
 # debug information files
 *.dwo
+
+# Ignore Perl-specific temporary files
+*.pl~
+
+# Ignore common build and dependency directories
+node_modules/
+venv/
+dist/
+build/
+__pycache__/
