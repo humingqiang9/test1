@@ -39,3 +39,14 @@
 
 # debug information files
 *.dwo
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# R
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
