@@ -39,3 +39,6 @@
 
 # debug information files
 *.dwo
+
+# Ignore XML files, as per the added file in the change list
+*.xml
