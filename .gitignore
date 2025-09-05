@@ -39,3 +39,14 @@
 
 # debug information files
 *.dwo
+
+# PHP specific
+*.log
+*.tmp
+*.temp
+.php_cs.cache
+.php_cs.fixed
+.phpunit.result.cache
+.php_cs
+/vendor/
+/composer.phar
