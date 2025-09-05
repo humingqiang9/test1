@@ -33,9 +33,26 @@
 *.lib
 
 # Executables
-*.exe
-*.out
 *.app
 
 # debug information files
 *.dwo
+
+# Go specific files and directories
+# Go binary files
+*.exe
+!*.exe.go
+*.out
+!*.out.go
+
+# Go test binary files
+*_test
+
+# Go vendor directory
+/vendor/
+
+# Go module download directory
+/pkg/mod/
+
+# Go build cache
+/bin/
