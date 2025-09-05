@@ -39,3 +39,20 @@
 
 # debug information files
 *.dwo
+
+# Log files
+*.log
+
+# Environment files
+.env
+.venv
+env/
+venv/
+
+# Build and distribution directories
+dist/
+build/
+
+# Cache directories
+__pycache__/
+*.pyc
