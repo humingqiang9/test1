@@ -39,3 +39,13 @@
 
 # debug information files
 *.dwo
+
+# Node.js dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+
+# Log files
+*.log
