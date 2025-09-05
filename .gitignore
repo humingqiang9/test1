@@ -39,3 +39,12 @@
 
 # debug information files
 *.dwo
+
+# Swift Package Manager
+.build/
+Package.resolved
+
+# Xcode
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+DerivedData/
