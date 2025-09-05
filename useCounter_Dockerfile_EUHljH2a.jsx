@@ -1,0 +1,18 @@
+import { useState, useCallback } from 'react';
+
+/**
+ * A custom React hook that manages a counter state.
+ * @param {number} initialCount - The initial value for the counter. Defaults to 0.
+ * @returns {Object} An object containing the current count and functions to increment, decrement, and reset the counter.
+ */
+const useCounter = (initialCount = 0) => {
+  const [count, setCount] = useState(initialCount);
+
+  const increment = useCallback(() => setCount((c) => c + 1), []);
+  const decrement = useCallback(() => setCount((c) => c - 1), []);
+  const reset = useCallback(() => setCount(initialCount), [initialCount]);
+
+  return { count, increment, decrement, reset };
+};
+
+export default useCounter;

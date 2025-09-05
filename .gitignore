@@ -39,3 +39,9 @@
 
 # debug information files
 *.dwo
+
+# Dependencies and build artifacts (JavaScript/Node/React)
+node_modules
+dist
+build
+*.log
