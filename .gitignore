@@ -39,3 +39,21 @@
 
 # debug information files
 *.dwo
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+.venv/
+.pytest_cache/
+.coverage
+
+# Log and data files
+*.log
+*.txt
+*.png
