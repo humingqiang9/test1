@@ -1,0 +1,12 @@
+---
+- name: Copy a file to remote hosts
+  hosts: all
+  become: yes
+  tasks:
+    - name: Copy the file
+      ansible.builtin.copy:
+        src: /path/to/local/file.txt
+        dest: /path/to/remote/destination/file.txt
+        owner: root
+        group: root
+        mode: '0644'
