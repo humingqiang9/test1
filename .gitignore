@@ -14,9 +14,8 @@ pids
 *.seed
 *.pid.lock
 
-# Diagnostic reports
-*.log
-*.txt
+# XML Configuration files
+*.xml
 
 # Misc
 .DS_Store
