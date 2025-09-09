@@ -39,3 +39,30 @@
 
 # debug information files
 *.dwo
+
+# Verilog Simulation outputs
+*.vcd
+*.vpd
+*.fsdb
+*.shm
+*.log
+
+# Verilog Synthesis/Implementation outputs
+synth_*
+impl_*
+*.edf
+*.edn
+*.ngc
+*.ngd
+*.ncd
+*.pcf
+*.drc
+*.bgn
+
+# Verilog specific artifacts
+*.bak
+*.backup
+
+# Ignore common EDA tool directories
+work/
+lib/
