@@ -39,3 +39,26 @@
 
 # debug information files
 *.dwo
+
+# Python specific
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+
+# R specific
+.Rhistory
+.RData
+.Ruserdata
+
+# Data files
+*.csv
+*.json
+
+# R specific
+*.r
+.Rhistory
+.RData
+.Ruserdata
