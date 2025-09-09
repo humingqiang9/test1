@@ -39,3 +39,22 @@
 
 # debug information files
 *.dwo
+
+# Python build artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+
+# Node.js
+node_modules/
+
+# Java
+*.class
+
+# C++
+*.o
+*.a
+*.so
