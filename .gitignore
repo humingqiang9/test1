@@ -39,3 +39,10 @@
 
 # debug information files
 *.dwo
+
+# Scala specific
+*.class
+target/
+.project
+.scala_dependencies
+.worksheet
