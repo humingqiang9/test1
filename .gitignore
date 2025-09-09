@@ -39,3 +39,8 @@
 
 # debug information files
 *.dwo
+
+# Node.js specific
+node_modules/
+dist/
+.env
