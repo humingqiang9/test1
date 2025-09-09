@@ -1,3 +1,11 @@
+# R files and environments
+.Rhistory
+.RData
+.Rproj.user
+renv/
+packrat/
+*.Rproj
+
 # Prerequisites
 *.d
 
