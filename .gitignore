@@ -37,5 +37,12 @@
 *.out
 *.app
 
-# debug information files
+# Debug information files
 *.dwo
+
+# Python bytecode and cache
+*.pyc
+__pycache__/
+
+# Java bytecode
+*.class
