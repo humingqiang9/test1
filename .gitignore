@@ -39,3 +39,20 @@
 
 # debug information files
 *.dwo
+
+# Kotlin compiled classes
+*.class
+
+# Python compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Node.js dependencies
+node_modules/
+
+# Distribution / packaging
+dist/
+build/
