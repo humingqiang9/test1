@@ -71,5 +71,6 @@ ENV/
 # Node.js / npm
 node_modules/
 
-# Archives
-*.tar.gz
+# C# ASP.NET Core
+# Ignore generated files specific to ASP.NET Core
+**/*Controller*.cs
