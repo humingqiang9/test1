@@ -39,3 +39,29 @@
 
 # debug information files
 *.dwo
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+.venv/
+env.bak/
+venv.bak/
+.pytest_cache/
+.coverage
+
+# Node.js
+node_modules/
+
+# General
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+dist/
+build/
