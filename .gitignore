@@ -39,3 +39,6 @@
 
 # debug information files
 *.dwo
+
+# PowerShell scripts
+*.ps1
