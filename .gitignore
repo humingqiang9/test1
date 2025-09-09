@@ -39,3 +39,17 @@
 
 # debug information files
 *.dwo
+
+# General build artifacts and dependency directories
+__pycache__/
+*.py[cod]
+*$py.class
+build/
+dist/
+node_modules/
+*.egg-info/
+
+# Zig-specific artifacts and cache directories
+.zig-cache/
+zig-cache/
+zig-out/
