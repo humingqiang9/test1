@@ -39,3 +39,10 @@
 
 # debug information files
 *.dwo
+
+# Node.js dependencies
+node_modules/
+
+# TypeScript build output
+*.tsbuildinfo
+
