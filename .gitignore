@@ -39,3 +39,29 @@
 
 # debug information files
 *.dwo
+
+# Python build artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.pyc
+
+# Java build artifacts
+*.class
+
+# Scala build artifacts
+*.class
+
+# Node.js
+node_modules/
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# Build outputs
+dist/
+build/
