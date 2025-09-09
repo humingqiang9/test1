@@ -58,3 +58,13 @@ node_modules/
 *.o
 *.a
 *.so
+
+# MATLAB
+*.m~
+
+# PowerShell
+*.ps1
+
+# Temporary files
+*.tmp
+*~
