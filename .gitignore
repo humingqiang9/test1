@@ -39,3 +39,12 @@
 
 # debug information files
 *.dwo
+
+# Thrift generated files and directories
+*_service_*.py
+*_service_*.js
+*_service_*.java
+*_service_*.go
+*_service_*.rb
+*_service_*.php
+*_service_*.rs
