@@ -39,3 +39,7 @@
 
 # debug information files
 *.dwo
+
+# Julia-specific ignores
+*.ji
+Manifest.toml
