@@ -7,6 +7,10 @@
 *.o
 *.obj
 
+# Rust
+target/
+Cargo.lock
+
 # Precompiled Headers
 *.gch
 *.pch
