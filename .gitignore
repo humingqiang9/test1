@@ -52,3 +52,19 @@
 *.fls
 *.fdb_latexmk
 *.synctex.gz
+
+# Python build artifacts and virtual environments
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+build/
+dist/
+*.egg-info/
