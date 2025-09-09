@@ -64,3 +64,12 @@ node_modules/
 # General
 dist/
 build/
+
+# C# / .NET
+[Dd]ebug/
+[Rr]elease/
+[Bb]in/
+[Oo]bj/
+packages/
+*.user
+*.suo
