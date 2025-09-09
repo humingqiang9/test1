@@ -39,3 +39,9 @@
 
 # debug information files
 *.dwo
+
+# Python specific ignores
+*.pyc
+*.pyo
+__pycache__/
+*.pyc.__tmp__
