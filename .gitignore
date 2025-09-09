@@ -22,9 +22,8 @@
 *.dylib
 *.dll
 
-# Fortran module files
-*.mod
-*.smod
+# Shell scripts
+*.sh
 
 # Compiled Static libraries
 *.lai
