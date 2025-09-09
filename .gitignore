@@ -39,3 +39,7 @@
 
 # debug information files
 *.dwo
+
+# OCaml build artifacts
+*.cmi
+*.cmx
