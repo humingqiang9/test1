@@ -40,5 +40,8 @@
 # debug information files
 *.dwo
 
+# Ignore common backup file patterns
+*_backup_*
+
 # Ignore HTML files, as they are likely build artifacts or documentation in this context
 *.html
