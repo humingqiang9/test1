@@ -39,3 +39,38 @@
 
 # debug information files
 *.dwo
+
+# LaTeX build output
+*.aux
+*.toc
+*.log
+*.out
+*.bbl
+*.blg
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.run.xml
+*.bcf
+*.blg
+*.nav
+*.snm
+*.vrb
+*.thm
+*.toc
+
+# Python build artifacts and virtual environments
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pyc.swp
+.pytest_cache/
+.coverage
+.pytest_cache/
+.venv/
+venv/
+env/
+ENV/
