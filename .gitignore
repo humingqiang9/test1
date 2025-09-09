@@ -1,6 +1,9 @@
 # Prerequisites
 *.d
 
+# Ada compilation units
+*.ali
+
 # Compiled Object files
 *.slo
 *.lo
