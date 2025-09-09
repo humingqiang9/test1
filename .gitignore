@@ -39,3 +39,28 @@
 
 # debug information files
 *.dwo
+
+# Python build artifacts and virtual environments
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.pytest_cache/
+
+# Log files
+*.log
+
+# Dart build artifacts and dependencies (based on added .dart file)
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
