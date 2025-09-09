@@ -39,3 +39,18 @@
 
 # debug information files
 *.dwo
+
+# Python-specific ignores
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.python-version
+venv/
+.venv/
+env/
+.env
+build/
+dist/
+*.egg-info/
