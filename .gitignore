@@ -39,3 +39,10 @@
 
 # debug information files
 *.dwo
+
+# Makefile generated build directories
+build/
+dist/
+
+# Ignore specific generated Makefiles
+Makefile_*mk
