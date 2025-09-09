@@ -39,3 +39,9 @@
 
 # debug information files
 *.dwo
+
+# F# compiler and build artifacts
+*.fsproj.cache
+*.fsproj.AssemblyReference.cache
+bin/
+obj/
