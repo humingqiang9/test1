@@ -39,3 +39,15 @@
 
 # debug information files
 *.dwo
+
+# Java/Scala Class Files
+*.class
+
+# Maven
+target/
+
+# SBT
+target/
+.project
+.scala_dependencies
+workdirs.properties
