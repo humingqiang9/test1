@@ -39,3 +39,11 @@
 
 # debug information files
 *.dwo
+
+# Node.js / Angular specific
+node_modules/
+dist/
+.env
+*.log
+.npm
+.angular/cache
