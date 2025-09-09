@@ -21,6 +21,7 @@
 *.so
 *.dylib
 *.dll
+*.beam
 
 # Fortran module files
 *.mod
