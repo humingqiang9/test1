@@ -39,3 +39,8 @@
 
 # debug information files
 *.dwo
+
+# PHP specific
+# Ignore generated PHP files or logs, but not the source .php files
+*_*.php
+*.log
