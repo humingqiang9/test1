@@ -39,3 +39,16 @@
 
 # debug information files
 *.dwo
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.pyc.orig
+
+# Ignore specific added files
+PiwBdAvHXJ.py
+filter_script_template.py
+filtered_data.csv
