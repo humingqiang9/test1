@@ -39,3 +39,19 @@
 
 # debug information files
 *.dwo
+
+# Added rules for C++/Unreal Engine project
+# Binaries and build artifacts
+Binaries/
+Build/
+
+# IDE and editor files
+*.VC.db
+*.VC.VC.opendb
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.tmp_proj
+*.user
+*.userosscache
