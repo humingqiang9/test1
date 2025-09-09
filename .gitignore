@@ -39,3 +39,27 @@
 
 # debug information files
 *.dwo
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+.venv/
+.pyenv/
+
+# Logs
+logs/
+*.log
+
+# Test results
+timing_results/
+*.txt
+
+# OS generated
+.DS_Store
+Thumbs.db
