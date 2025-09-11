@@ -1,0 +1,28 @@
+<div class="profile-container" *ngIf="profile">
+  <div class="profile-header">
+    <img *ngIf="profile.avatarUrl; else defaultAvatar" [src]="profile.avatarUrl" [alt]="profile.name" class="profile-avatar">
+    <ng-template #defaultAvatar>
+      <div class="profile-avatar-default">{{ profile.name.charAt(0) }}</div>
+    </ng-template>
+    <div class="profile-basic-info">
+      <h2>{{ profile.name }}</h2>
+      <p>{{ profile.email }}</p>
+    </div>
+  </div>
+  
+  <div class="profile-details" *ngIf="profile.bio || profile.joinDate">
+    <div class="profile-bio" *ngIf="profile.bio">
+      <h3>About</h3>
+      <p>{{ profile.bio }}</p>
+    </div>
+    
+    <div class="profile-join-date" *ngIf="profile.joinDate">
+      <h3>Member since</h3>
+      <p>{{ profile.joinDate | date:'longDate' }}</p>
+    </div>
+  </div>
+</div>
+
+<div class="no-profile" *ngIf="!profile">
+  <p>No profile information available</p>
+</div>
