@@ -1,0 +1,1 @@
+Get-Process > process_list.txt
