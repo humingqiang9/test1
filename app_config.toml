@@ -1,0 +1,30 @@
+# Конфигурация приложения
+
+[server]
+host = "0.0.0.0"
+port = 8080
+debug = false
+
+[database]
+host = "localhost"
+port = 5432
+name = "myapp_db"
+user = "admin"
+password = "secure_password"
+ssl_mode = "require"
+
+[logging]
+level = "info"
+format = "json"
+output = "file"
+file_path = "/var/log/myapp/app.log"
+
+[security]
+secret_key = "super_secret_key_here"
+allowed_hosts = ["localhost", "127.0.0.1"]
+cors_origins = ["https://example.com"]
+
+[features]
+enable_api = true
+enable_ui = true
+max_upload_size = "10MB"
