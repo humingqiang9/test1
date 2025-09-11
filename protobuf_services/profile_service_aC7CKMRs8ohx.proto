@@ -1,0 +1,46 @@
+syntax = "proto3";
+
+// Profile service for managing user profiles
+
+package profile;
+
+// User profile message
+message Profile {
+  string user_id = 1;
+  string username = 2;
+  string email = 3;
+  string full_name = 4;
+  int64 created_at = 5; // Unix timestamp
+  bool is_active = 6;
+}
+
+// Request message for getting a profile
+message GetProfileRequest {
+  string user_id = 1;
+}
+
+// Response message for getting a profile
+message GetProfileResponse {
+  Profile profile = 1;
+  bool found = 2;
+}
+
+// Request message for updating a profile
+message UpdateProfileRequest {
+  Profile profile = 1;
+}
+
+// Response message for updating a profile
+message UpdateProfileResponse {
+  bool success = 1;
+  string message = 2;
+}
+
+// Service definition for profile management
+service ProfileService {
+  // Get a user profile by ID
+  rpc GetProfile(GetProfileRequest) returns (GetProfileResponse);
+  
+  // Update a user profile
+  rpc UpdateProfile(UpdateProfileRequest) returns (UpdateProfileResponse);
+}
