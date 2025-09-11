@@ -1,0 +1,8 @@
+---
+- name: Скопировать файл
+  copy:
+    src: source_file.txt
+    dest: destination_file.txt
+    owner: root
+    group: root
+    mode: '0644'
