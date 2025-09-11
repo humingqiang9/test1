@@ -1,0 +1,44 @@
+V "GNAT Lib v12"
+P ZX
+
+RN
+RV NO_DIRECT_BOOLEAN_OPERATORS
+RV NO_RECURSION
+
+U math_operations%b	math_operations.adb	1957b68f NE OO PK
+
+U math_operations%s	math_operations.ads	f6ecc274 EE NE OO PK
+
+D math_operations.ads	20250911201720 f6ecc274 math_operations%s
+D math_operations.adb	20250911201726 efbb74fb math_operations%b
+D system.ads		20220819080952 a2da961d system%s
+G a e
+G c Z s b [factorial math_operations 7 13 none]
+G c Z s b [gcd math_operations 10 13 none]
+G c Z s b [lcm math_operations 13 13 none]
+G c Z s b [is_prime math_operations 16 13 none]
+G c Z s b [power math_operations 19 13 none]
+X 1 math_operations.ads
+4K9*Math_Operations 21l5 21e20 2|4b14 80l5 80t20
+7V13*Factorial{natural} 7>24 2|7b13 12s21 14l8 14t17
+7i24 N{natural} 2|7b24 9r10 9r19 12r17 12r31
+10V13*GCD{natural} 10>18 10>21 2|17b13 28l8 28t11 36s27
+10i18 A{natural} 2|17b18 18r27
+10i21 B{natural} 2|17b21 19r27
+13V13*LCM{natural} 13>18 13>21 2|31b13 38l8 38t11
+13i18 A{natural} 2|31b18 33r10 36r18 36r31
+13i21 B{natural} 2|31b21 33r19 36r22 36r34
+16V13*Is_Prime{boolean} 16>23 2|41b13 62l8 62t16
+16i23 N{natural} 2|41b23 43r10 45r13 47r13 47r28 54r25 55r16 55r31
+19V13*Power{integer} 19>20 19>36 2|65b13 78l8 78t13
+19i20 Base{integer} 2|65b20 67r30
+19i36 Exponent{natural} 2|65b36 68r34
+X 2 math_operations.adb
+18i7 Temp_A{natural} 23r23 24m10 27r14
+19i7 Temp_B{natural} 22r13 23r34 24r20 25m10
+20i7 Remainder{natural} 23m10 25r20
+52i10 I{natural} 54r16 54r20 55r22 55r38 58m13 58r18
+66i7 Result{integer} 72m13 72r23 77r14
+67i7 Temp_Base{integer} 72r32 75m10 75r23 75r35
+68i7 Temp_Exponent{natural} 70r13 71r13 74m10 74r27
+
