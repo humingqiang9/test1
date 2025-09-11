@@ -1,0 +1,59 @@
+name: Run Tests on Push
+
+on:
+  push:
+    branches:
+      - main
+      - develop
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    strategy:
+      matrix:
+        node-version: [14.x, 16.x, 18.x]
+        python-version: [3.8, 3.9, "3.10"]
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v3
+
+      - name: Set up Node.js ${{ matrix.node-version }}
+        if: matrix.node-version != 'none'
+        uses: actions/setup-node@v3
+        with:
+          node-version: ${{ matrix.node-version }}
+
+      - name: Set up Python ${{ matrix.python-version }}
+        if: matrix.python-version != 'none'
+        uses: actions/setup-python@v4
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Install dependencies
+        run: |
+          # Install Python dependencies if requirements.txt exists
+          if [ -f requirements.txt ]; then
+            pip install -r requirements.txt
+          fi
+          
+          # Install Node.js dependencies if package.json exists
+          if [ -f package.json ]; then
+            npm ci
+          fi
+
+      - name: Run tests
+        run: |
+          # Run Python tests if .py files exist
+          if ls *.py >/dev/null 2>&1; then
+            python -m pytest
+          fi
+          
+          # Run Node.js tests if package.json exists
+          if [ -f package.json ]; then
+            npm test
+          fi
