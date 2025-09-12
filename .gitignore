@@ -1,80 +1,12 @@
-# Prerequisites
-*.d
-
-# Compiled Object files
-*.slo
-*.lo
-*.o
-*.obj
-
-# Precompiled Headers
-*.gch
-*.pch
-
-# Linker files
-*.ilk
-
-# Debugger Files
-*.pdb
-
-# Compiled Dynamic libraries
-*.so
-*.dylib
-*.dll
-
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
-*.lai
-*.la
-*.a
-*.lib
-
-# Executables
-*.exe
-*.out
-*.app
-
-# debug information files
-*.dwo
-
-# LaTeX build output
-*.aux
-*.toc
-*.log
-*.out
-*.bbl
-*.blg
-*.lof
-*.lot
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.run.xml
-*.bcf
-*.blg
-*.nav
-*.snm
-*.vrb
-*.thm
-*.toc
-
-# Python build artifacts and virtual environments
-__pycache__/
+# Compiled and build artifacts
 *.pyc
-*.pyo
-*.pyd
-*.pyc.swp
-.pytest_cache/
-.coverage
-.pytest_cache/
-.venv/
-venv/
-env/
-ENV/
+dist/
 
-# Perl build artifacts
-*.pl~
+# Dependencies
+node_modules/
 
+# Environment
+.env.local
+
+# Editors
+.vscode/
