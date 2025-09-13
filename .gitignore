@@ -1,41 +1,19 @@
-# Prerequisites
-*.d
+# MATLAB generated files
+*.fig
+*.mex*
+*.mat
+*.asv
+*.bak
+*.tmp
 
-# Compiled Object files
-*.slo
-*.lo
-*.o
-*.obj
+# Logs and temp files
+*.log
 
-# Precompiled Headers
-*.gch
-*.pch
+# Environment
+.env
+.env.local
+.env.*
 
-# Linker files
-*.ilk
-
-# Debugger Files
-*.pdb
-
-# Compiled Dynamic libraries
-*.so
-*.dylib
-*.dll
-
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
-*.lai
-*.la
-*.a
-*.lib
-
-# Executables
-*.exe
-*.out
-*.app
-
-# debug information files
-*.dwo
+# Editors
+.vscode/
+.idea/
