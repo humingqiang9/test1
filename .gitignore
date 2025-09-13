@@ -1,41 +1,47 @@
-# Prerequisites
-*.d
-
-# Compiled Object files
-*.slo
-*.lo
+# Compiled and build artifacts
+*.exe
+*.dll
+*.so
+*.a
+*.out
+*.class
+*.pyc
+__pycache__/
 *.o
 *.obj
+dist/
+build/
+target/
+.gradle/
 
-# Precompiled Headers
-*.gch
-*.pch
+# Dependencies
+node_modules/
+venv/
+.venv/
+.mypy_cache/
+.pytest_cache/
 
-# Linker files
-*.ilk
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
 
-# Debugger Files
-*.pdb
+# Environment
+.env
+.env.local
+.env.*
 
-# Compiled Dynamic libraries
-*.so
-*.dylib
-*.dll
+# Editors and IDEs
+.vscode/
+.idea/
+*.code-workspace
 
-# Fortran module files
-*.mod
-*.smod
+# System files
+.DS_Store
+Thumbs.db
 
-# Compiled Static libraries
-*.lai
-*.la
-*.a
-*.lib
-
-# Executables
-*.exe
-*.out
-*.app
-
-# debug information files
-*.dwo
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
