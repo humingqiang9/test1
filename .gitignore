@@ -1,59 +1,29 @@
-# Prerequisites
-*.d
+# Compiled and build artifacts
+*.fs.js
+*.fs.js.map
+*.fs.js.tmp
+*.fs.js~
 
-# Compiled Object files
-*.slo
-*.lo
-*.o
-*.obj
-
-# Precompiled Headers
-*.gch
-*.pch
-
-# Linker files
-*.ilk
-
-# Debugger Files
-*.pdb
-
-# Compiled Dynamic libraries
-*.so
-*.dylib
-*.dll
-
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
-*.lai
-*.la
-*.a
-*.lib
-
-# Executables
-*.exe
-*.out
-*.app
-
-# debug information files
-*.dwo
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.pytest_cache/
-
-# Node.js
+# Dependencies
 node_modules/
 
-# Venv
-venv/
-.env
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
-# Build directories
-dist/
-build/
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# System/Environment files
+.DS_Store
+Thumbs.db
+
+# Original rules preserved
+*.log
