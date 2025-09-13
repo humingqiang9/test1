@@ -1,69 +1,29 @@
-# Prerequisites
-*.d
-
-# Compiled Object files
-*.slo
-*.lo
-*.o
-*.obj
-
-# Precompiled Headers
-*.gch
-*.pch
-
-# Linker files
-*.ilk
-
-# Debugger Files
-*.pdb
-
-# Compiled Dynamic libraries
-*.so
-*.dylib
-*.dll
-
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
-*.lai
-*.la
-*.a
-*.lib
-
-# Executables
-*.exe
-*.out
-*.app
-
-# debug information files
-*.dwo
-
-# Ignore GitHub workflows
-.github/workflows/
-
-# Ignore common Python build artifacts and virtual environments
-__pycache__/
+# Compiled and build artifacts
+*.m
 *.pyc
-*.pyo
-*.pyd
-.Python
-venv/
-env/
-build/
+__pycache__/
 dist/
-*.egg-info/
-.pytest_cache/
+build/
 
-# Ignore common Node.js artifacts
+# Dependencies
 node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
+.venv/
+venv/
 
-# Ignore log files
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
-# Ignore Docker build context files that might be generated
-Dockerfile_*
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# System/Environment files
+.DS_Store
+Thumbs.db
