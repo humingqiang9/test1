@@ -1,77 +1,41 @@
-# Prerequisites
-*.d
-
-# Compiled Object files
-*.slo
-*.lo
+# Compiled and build artifacts
+*.class
 *.o
 *.obj
-
-# Precompiled Headers
-*.gch
-*.pch
-
-# Linker files
-*.ilk
-
-# Debugger Files
-*.pdb
-
-# Compiled Dynamic libraries
-*.so
-*.dylib
-*.dll
-
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
-*.lai
-*.la
-*.a
-*.lib
-
-# Executables
 *.exe
-*.out
-*.app
-
-# debug information files
-*.dwo
-
-# Python-specific artifacts
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
+*.dll
 *.so
-.coverage
-.pytest_cache/
-.pytest_cache
-.tox/
-.tox
-egg/
-build/
+*.a
+*.out
 dist/
-*.egg-info/
-*.egg
-pip-log.txt
-pip-delete-this-directory.txt
-.pyenv/
+build/
+target/
 
-# Node.js / npm
+# Dependency directories
 node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-
-# Virtual environments
 venv/
 .venv/
-env/
-.env
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+.gradle/
 
-# Docker
-docker-compose_*.yml
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System/Environment files
+.DS_Store
+Thumbs.db
+.env
+.env.local
+*.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+coverage/
+htmlcov/
+.coverage
