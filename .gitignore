@@ -1,68 +1,34 @@
-# Prerequisites
-*.d
-
-# Compiled Object files
-*.slo
-*.lo
+# Compiled and build artifacts
+*.rb~
+*.class
 *.o
 *.obj
-
-# Precompiled Headers
-*.gch
-*.pch
-
-# Linker files
-*.ilk
-
-# Debugger Files
-*.pdb
-
-# Compiled Dynamic libraries
 *.so
-*.dylib
-*.dll
-
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
-*.lai
-*.la
 *.a
-*.lib
-
-# Executables
+*.dll
 *.exe
 *.out
-*.app
 
-# debug information files
-*.dwo
+# Dependencies
+vendor/
+Gemfile.lock
 
-# Verilog Simulation outputs
-*.vcd
-*.vpd
-*.fsdb
-*.shm
+# Logs and temp files
 *.log
+*.tmp
+*.swp
+*.swo
 
-# Verilog Synthesis/Implementation outputs
-synth_*
-impl_*
-*.edf
-*.edn
-*.ngc
-*.ngd
-*.ncd
-*.pcf
-*.drc
-*.bgn
+# Environment
+.env
+.env.local
+.env.*
 
-# Verilog specific artifacts
-*.bak
-*.backup
+# Editors
+.vscode/
+.idea/
+*.rb~
 
-# Ignore common EDA tool directories
-work/
-lib/
+# OS generated files
+.DS_Store
+Thumbs.db
