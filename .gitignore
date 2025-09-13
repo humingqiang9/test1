@@ -1,9 +1,6 @@
-# Docker artifacts
-Dockerfile_FlaskApp
-
 # Compiled and build artifacts
 *.pyc
-__pycache__/
+pycache/
 *.o
 *.obj
 dist/
