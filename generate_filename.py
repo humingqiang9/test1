@@ -3,5 +3,5 @@ import random
 import string
 
 # Generate a random filename
-filename = "test_" + ''.join(random.choices(string.ascii_lowercase, k=10)) + ".py"
+filename = "App_" + ''.join(random.choices(string.ascii_lowercase, k=10)) + ".scala"
 print(filename)
