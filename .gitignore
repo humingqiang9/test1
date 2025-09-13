@@ -1,41 +1,26 @@
-# Prerequisites
-*.d
+# Xcode
+*.xcworkspace
+*.xcodeproj/xcuserdata
+*.xcodeproj/project.xcworkspace
+*.swiftmodule
+*.swiftdoc
+*.dSYM
+build/
 
-# Compiled Object files
-*.slo
-*.lo
-*.o
-*.obj
+# Swift Package Manager
+/.build/
+/Packages/
+*.xcodeproj/xcshareddata
 
-# Precompiled Headers
-*.gch
-*.pch
+# IDE
+.vscode/
+.idea/
 
-# Linker files
-*.ilk
+# System
+.DS_Store
+Thumbs.db
 
-# Debugger Files
-*.pdb
-
-# Compiled Dynamic libraries
-*.so
-*.dylib
-*.dll
-
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
-*.lai
-*.la
-*.a
-*.lib
-
-# Executables
-*.exe
-*.out
-*.app
-
-# debug information files
-*.dwo
+# Logs and temp files
+*.log
+*.tmp
+*.swp
