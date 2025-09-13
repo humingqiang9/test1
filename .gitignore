@@ -1,68 +1,29 @@
-# Prerequisites
-*.d
+# Solidity project artifacts
+*.solc
+*.abi
+*.bin
+*.metadata
+*.ast
+*.evm
+*.ewasm
 
-# Compiled Object files
-*.slo
-*.lo
-*.o
-*.obj
-
-# Precompiled Headers
-*.gch
-*.pch
-
-# Linker files
-*.ilk
-
-# Debugger Files
-*.pdb
-
-# Compiled Dynamic libraries
-*.so
-*.dylib
-*.dll
-
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
-*.lai
-*.la
-*.a
-*.lib
-
-# Executables
-*.exe
-*.out
-*.app
-
-# debug information files
-*.dwo
-
-# High-level language build artifacts and modules
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-ENV/
-.venv/
-env.bak/
-venv.bak/
-
+# Dependencies
 node_modules/
-jspm_packages/
 
-dist/
-build/
-*.egg-info/
-*.egg
+# Environment
+.env
+.env.local
+.env.*
 
-# IDE specific files
+# Editors
 .vscode/
 .idea/
+
+# Logs and temp files
+*.log
+*.tmp
 *.swp
-*.swo
+
+# System files
+.DS_Store
+Thumbs.db
