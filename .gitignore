@@ -1,44 +1,17 @@
-# Prerequisites
-*.d
+# Temp files and shell scripts
+list_files_$(date)
+*.sh
 
-# Compiled Object files
-*.slo
-*.lo
-*.o
-*.obj
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
-# Precompiled Headers
-*.gch
-*.pch
+# Environment
+.env
+.env.local
+.env.*
 
-# Linker files
-*.ilk
-
-# Debugger Files
-*.pdb
-
-# Compiled Dynamic libraries
-*.so
-*.dylib
-*.dll
-
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
-*.lai
-*.la
-*.a
-*.lib
-
-# Executables
-*.exe
-*.out
-*.app
-
-# debug information files
-*.dwo
-
-# Ignore HTML files, as they are generated
-*.html
+# Editors
+.vscode/
+.idea/
