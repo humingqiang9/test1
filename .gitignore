@@ -1,41 +1,25 @@
-# Prerequisites
-*.d
+# Compiled and build artifacts
+*.css.map
+dist/
+build/
 
-# Compiled Object files
-*.slo
-*.lo
-*.o
-*.obj
+# Dependencies
+node_modules/
 
-# Precompiled Headers
-*.gch
-*.pch
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
-# Linker files
-*.ilk
+# Environment
+.env
+.env.local
+.env.*
 
-# Debugger Files
-*.pdb
+# Editors
+.vscode/
+.idea/
 
-# Compiled Dynamic libraries
-*.so
-*.dylib
-*.dll
-
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
-*.lai
-*.la
-*.a
-*.lib
-
-# Executables
-*.exe
-*.out
-*.app
-
-# debug information files
-*.dwo
+# System/Environment files
+.DS_Store
+Thumbs.db
