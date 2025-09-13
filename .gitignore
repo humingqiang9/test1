@@ -1,41 +1,57 @@
-# Prerequisites
-*.d
-
-# Compiled Object files
-*.slo
-*.lo
+# Android project artifacts and dependencies
+*.apk
+*.aab
+*.ap_
+*.class
+*.dex
+*.jar
+*.war
+*.ear
+*.so
+*.dll
+*.dylib
+*.lib
+*.a
 *.o
 *.obj
-
-# Precompiled Headers
-*.gch
-*.pch
-
-# Linker files
-*.ilk
-
-# Debugger Files
-*.pdb
-
-# Compiled Dynamic libraries
-*.so
-*.dylib
-*.dll
-
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
-*.lai
-*.la
-*.a
-*.lib
-
-# Executables
-*.exe
 *.out
-*.app
 
-# debug information files
-*.dwo
+# Build directories
+build/
+.gradle/
+.cordova/
+platforms/
+plugins/
+.DS_Store
+Thumbs.db
+
+# IDE and editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+*.log
+*.tmp
+
+# Environment files
+.env
+.env.local
+.env.*
+
+# Android specific
+/local.properties
+/captures/
+/gradle-app.setting
+/proguard/
+/reports/
+/.settings/
+/caches/
+/.externalNativeBuild/
+/.cxx/
+/*.keystore
+/*.jks
+/*.p12
+/*.pfx
+
+# Original rules preserved
+*.log
