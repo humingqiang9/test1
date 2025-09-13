@@ -1,50 +1,38 @@
-# Prerequisites
-*.d
-
-# Compiled Object files
-*.slo
-*.lo
+# Compiled and build artifacts
 *.o
 *.obj
+sort_program
 
-# Precompiled Headers
-*.gch
-*.pch
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
 
-# Linker files
-*.ilk
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
 
-# Debugger Files
-*.pdb
+# Environment
+.env
+.env.local
+.env.*
 
-# Compiled Dynamic libraries
-*.so
-*.dylib
-*.dll
+# Editors
+.vscode/
+.idea/
 
-# Fortran module files
-*.mod
-*.smod
+# System/Environment files
+.DS_Store
+Thumbs.db
 
-# Compiled Static libraries
-*.lai
-*.la
-*.a
-*.lib
-
-# Executables
-*.exe
-*.out
-*.app
-
-# debug information files
-*.dwo
-
-# Swift Package Manager
-.build/
-Package.resolved
-
-# Xcode
-*.xcodeproj/xcuserdata/
-*.xcworkspace/xcuserdata/
-DerivedData/
+# Original rules preserved
+*.log
