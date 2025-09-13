@@ -1,41 +1,26 @@
-# Prerequisites
-*.d
+# Docker
+*Dockerfile_*
 
-# Compiled Object files
-*.slo
-*.lo
-*.o
-*.obj
+# Environment
+.env
+.env.local
+.env.*
 
-# Precompiled Headers
-*.gch
-*.pch
+# IDEs
+.vscode/
 
-# Linker files
-*.ilk
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
-# Debugger Files
-*.pdb
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+dist/
+build/
 
-# Compiled Dynamic libraries
-*.so
-*.dylib
-*.dll
-
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
-*.lai
-*.la
-*.a
-*.lib
-
-# Executables
-*.exe
-*.out
-*.app
-
-# debug information files
-*.dwo
+# Dependencies
+venv/
+.venv/
+node_modules/
