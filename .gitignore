@@ -1,57 +1,29 @@
-# Prerequisites
-*.d
-
-# Compiled Object files
-*.slo
-*.lo
+# Compiled and build artifacts
+*.pp
 *.o
 *.obj
+dist/
+build/
 
-# Precompiled Headers
-*.gch
-*.pch
+# Dependencies
+.venv/
+venv/
+node_modules/
 
-# Linker files
-*.ilk
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
-# Debugger Files
-*.pdb
+# Environment
+.env
+.env.local
+.env.*
 
-# Compiled Dynamic libraries
-*.so
-*.dylib
-*.dll
+# Editors
+.vscode/
+.idea/
 
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
-*.lai
-*.la
-*.a
-*.lib
-
-# Executables
-*.exe
-*.out
-*.app
-
-# debug information files
-*.dwo
-
-# Julia specific
-*.jl.cov
-*.jl.mem
-*_jll.jl
-
-# Ignore Julia packages and build artifacts
-julia_projects/.Julia*
-julia_projects/LocalPreferences.toml
-julia_projects/Manifest.toml
-julia_projects/packages/
-julia_projects/artifacts/
-julia_projects/compiled/
-
-# Ignore downloaded Julia binaries
-julia_projects/julia-*-linux-x86_64.tar.gz
+# System/Environment files
+.DS_Store
+Thumbs.db
