@@ -1,44 +1,14 @@
-# Prerequisites
-*.d
+# Compiled and build artifacts
+*.pyc
+pycache/
+dist/
+build/
 
-# Compiled Object files
-*.slo
-*.lo
-*.o
-*.obj
+# Dependencies
+node_modules/
 
-# Precompiled Headers
-*.gch
-*.pch
+# Environment
+.env.local
 
-# Linker files
-*.ilk
-
-# Debugger Files
-*.pdb
-
-# Compiled Dynamic libraries
-*.so
-*.dylib
-*.dll
-
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
-*.lai
-*.la
-*.a
-*.lib
-
-# Executables
-*.exe
-*.out
-*.app
-
-# debug information files
-*.dwo
-
-# Ignore HTML files, as they are generated
-*.html
+# Editors
+.vscode/
