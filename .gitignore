@@ -1,41 +1,33 @@
-# Prerequisites
-*.d
-
-# Compiled Object files
-*.slo
-*.lo
+# Compiled and build artifacts
+dist/
+build/
 *.o
 *.obj
 
-# Precompiled Headers
-*.gch
-*.pch
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
 
-# Linker files
-*.ilk
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
-# Debugger Files
-*.pdb
+# Environment
+.env
+.env.local
+.env.*
 
-# Compiled Dynamic libraries
-*.so
-*.dylib
-*.dll
+# Editors
+.vscode/
+.idea/
 
-# Fortran module files
-*.mod
-*.smod
+# System/Environment files
+.DS_Store
+Thumbs.db
 
-# Compiled Static libraries
-*.lai
-*.la
-*.a
-*.lib
-
-# Executables
-*.exe
-*.out
-*.app
-
-# debug information files
-*.dwo
+# Original rules preserved
+Makefile_random12345
